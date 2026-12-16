@@ -1,0 +1,4 @@
+# Larang eksekusi skrip di folder unggahan
+<FilesMatch "\.(php|phtml|php3|php4|php5|phps|phar)$">
+    Require all denied
+</FilesMatch>
