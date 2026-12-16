@@ -1,0 +1,77 @@
+:root { --biru: #14355e; --biru-tua: #0e2644; --ink: #14243b; --abu: #5a6b82; --krem: #eef3f9; --garis: #d5dde8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; font-family: "Segoe UI", Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.65; background: #fff; }
+h1, h2, h3, .merek b { font-family: "Segoe UI", Arial, Helvetica, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #e9a23b; outline-offset: 2px; }
+.isi { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+.strip { background: var(--biru-tua); color: #fff; font-size: .85rem; }
+.strip .isi { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+
+.atas { background: #fff; border-bottom: 1px solid var(--garis); position: sticky; top: 0; z-index: 10; }
+.atas .isi { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+.merek { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo { width: 46px; height: 46px; border-radius: 50%; background: var(--biru); display: grid; place-items: center; font-size: 1.2rem; }
+.merek b { display: block; color: var(--biru); letter-spacing: .03em; font-size: 1.05rem; line-height: 1.1; }
+.merek small { color: var(--abu); font-size: .8rem; }
+.atas nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: .92rem; font-weight: 600; }
+.atas nav a { text-decoration: none; }
+.atas nav a:hover { color: var(--biru); }
+.atas nav .tombol-masuk { background: var(--biru); color: #fff; padding: 11px 24px; border-radius: 8px; }
+.atas nav .tombol-masuk:hover { background: var(--biru-tua); color: #fff; }
+
+.hero { background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,.93) 38%, rgba(255,255,255,.35) 72%, rgba(255,255,255,.1) 100%), url("../img/sekolah.jpg") center 40% / cover no-repeat; padding: 56px 0 64px; }
+.hero-teks { max-width: 560px; }
+.eyebrow { margin: 0 0 6px; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--ink); }
+.eyebrow.merah { color: var(--biru); }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.3rem); line-height: 1.08; margin: 0 0 16px; }
+.hero h1 em { font-style: normal; color: var(--biru); }
+.tombol-baris { display: flex; gap: 14px; flex-wrap: wrap; margin: 24px 0 26px; }
+.btn { display: inline-block; padding: 13px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: .95rem; border: 2px solid var(--biru); }
+.btn.isi-merah { background: var(--biru); color: #fff; }
+.btn.isi-merah:hover { background: var(--biru-tua); border-color: var(--biru-tua); }
+.btn.garis { background: #fff; color: var(--biru); }
+.btn.garis:hover { background: var(--krem); }
+.fitur { list-style: none; margin: 0; padding: 0; display: flex; gap: 28px; flex-wrap: wrap; font-size: .8rem; font-weight: 600; }
+.fitur li { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 70px; text-align: center; }
+.fitur span { font-size: 1.5rem; }
+
+.bagian { padding: 64px 0; }
+.bagian.krem { background: var(--krem); }
+.bagian h2 { font-size: clamp(1.6rem, 4vw, 2.1rem); margin: 0 0 12px; line-height: 1.2; }
+.dua-kolom { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.foto { width: 100%; border-radius: 12px; display: block; box-shadow: 0 8px 24px rgba(14, 38, 68, .22); aspect-ratio: 4 / 3; object-fit: cover; }
+.statistik { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 22px; background: var(--krem); border: 1px solid var(--garis); border-radius: 12px; padding: 18px; }
+.statistik div { text-align: center; }
+.statistik b { display: block; font: 700 1.9rem "Segoe UI", Arial, Helvetica, sans-serif; color: var(--biru); }
+.statistik span { font-size: .85rem; color: var(--abu); }
+
+.kartu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 24px 0 36px; }
+.kartu-grid article { background: #fff; border: 1px solid var(--garis); border-radius: 12px; padding: 22px; }
+.kartu-grid article > span { font-size: 1.8rem; }
+.kartu-grid h3 { margin: 8px 0 6px; font-size: 1.1rem; }
+.kartu-grid p { margin: 0; color: var(--abu); font-size: .93rem; }
+.sub-judul { font-size: 1.25rem; margin: 0 0 14px; }
+.langkah { margin: 0; padding-left: 22px; display: grid; gap: 8px; max-width: 680px; }
+
+.tiga-kolom { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 36px; }
+.tiga-kolom h3 { margin: 0 0 10px; font-size: 1.2rem; color: var(--biru); }
+.jam { width: 100%; border-collapse: collapse; }
+.jam td { padding: 8px 0; border-bottom: 1px solid var(--garis); }
+.jam td:last-child { text-align: right; font-weight: 600; }
+.aturan { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+
+.kaki { background: var(--biru-tua); color: #dbe6f3; font-size: .88rem; padding: 22px 0; }
+
+@media (max-width: 760px) {
+  .dua-kolom { grid-template-columns: 1fr; gap: 24px; }
+  .hero { background: linear-gradient(rgba(255,255,255,.93), rgba(255,255,255,.8)), url("../img/sekolah.jpg") center / cover no-repeat; }
+  .atas nav { gap: 14px; }
+}
+
+/* Aksen selaras dengan halaman login */
+.hero h1 em { color: var(--biru); box-shadow: inset 0 -0.18em 0 #e9a23b66; }
+.atas { border-bottom: 3px solid #e9a23b; }
